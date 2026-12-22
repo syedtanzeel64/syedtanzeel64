@@ -4,13 +4,13 @@
   <br /><br />
 
   <a href="https://syedtanzeelportfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-syedtanzeelportfolio.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
-  </a>
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  </a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/syed-tanzeel-maqsood">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  </a>&nbsp;&nbsp;
   <a href="mailto:syedtanzeel64@gmail.com">
-    <img src="https://img.shields.io/badge/Email-syedtanzeel64%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </div>
 
@@ -31,11 +31,11 @@ Full Stack Web Developer with **2+ years of experience** shipping responsive, hi
 
 | Project | Role & Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Hotel Management ERP](https://github.com/Tactition/Hotel-Managment-Software)** | Multi-property Hospitality Operating System featuring reservation tape charts, folio billing with GST slabs, housekeeping boards, dual light/dark themes, centralized CSS design tokens, and an 89-table relational schema. | `Laravel 11` `PHP` `Blade` `JavaScript` `Tailwind CSS` `MySQL` | [Repo](https://github.com/Tactition/Hotel-Managment-Software) |
-| **[Signature Grill](https://github.com/syedtanzeel64/signature-grill)** | Full-stack restaurant ordering platform with category/product management, cart & checkout flows, JWT-authenticated admin panel, Prisma ORM, and Framer Motion animations. | `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Tailwind CSS` | [Live](https://signature-grill.vercel.app) · [Repo](https://github.com/syedtanzeel64/signature-grill) |
+| **[Hotel Management ERP](https://github.com/Tactition/Hotel-Managment-Software)** | Multi-property Hospitality Operating System featuring reservation tape charts, folio billing with GST slabs, housekeeping boards, dual light/dark themes, centralized CSS design tokens, and an 89-table relational schema. | `Laravel 11` `PHP` `Blade` `JavaScript` `Tailwind` `MySQL` | [Repo](https://github.com/Tactition/Hotel-Managment-Software) |
+| **[Signature Grill](https://github.com/syedtanzeel64/signature-grill)** | Full-stack restaurant ordering platform with category/product management, cart & checkout flows, JWT-authenticated admin panel, Prisma ORM, and Framer Motion animations. | `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Tailwind` | [Live](https://signature-grill.vercel.app) · [Repo](https://github.com/syedtanzeel64/signature-grill) |
 | **[Saadat Kashmir Shawl Store](https://github.com/syedabsar99/kashmir-shawl-store)** *(Contributor)* | Production luxury e-commerce platform for authentic Kashmiri Pashmina, Woolen, and Silk shawls with dynamic catalogs, wishlist, order workflows, and an admin dashboard. | `React 18` `Vite` `Node.js` `Express` `MongoDB` | [Live](https://kashmir-shawl-store.vercel.app) · [Repo](https://github.com/syedabsar99/kashmir-shawl-store) |
 | **[Invoice Generator](https://github.com/syedtanzeel64/invoice-generator)** | Full-stack invoicing platform with real-time preview, JWT authentication, payment/balance tracking, and high-fidelity PDF export via `html2canvas` & `jsPDF`. | `React` `Node.js` `Express` `LibSQL` `JWT` | [Live](https://invoice-generator-one-mocha.vercel.app) · [Repo](https://github.com/syedtanzeel64/invoice-generator) |
-| **[Developer Portfolio](https://github.com/syedtanzeel64/portfolio-2026)** | Modern interactive portfolio backed by Firebase Firestore for dynamic project listings and contact form submissions. | `React` `Vite` `Tailwind CSS` `Firebase` `Framer Motion` | [Live](https://syedtanzeelportfolio.vercel.app) · [Repo](https://github.com/syedtanzeel64/portfolio-2026) |
+| **[Developer Portfolio](https://github.com/syedtanzeel64/portfolio-2026)** | Modern interactive portfolio backed by Firebase Firestore for dynamic project listings and contact form submissions. | `React` `Vite` `Tailwind` `Firebase` `Framer Motion` | [Live](https://syedtanzeelportfolio.vercel.app) · [Repo](https://github.com/syedtanzeel64/portfolio-2026) |
 
 > Additional production work at **Marina Technologies** includes hotel booking systems, live SSR/SSG travel portals, and school admission platforms with validated student/parent data workflows.
 
